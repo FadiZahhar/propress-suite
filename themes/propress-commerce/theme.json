@@ -1,0 +1,84 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#f2f7f4"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#16231b"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#516158"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#cad8cf"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#176b3a"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#0d4d29"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#d97706"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|system"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|primary",
+          "text": "var:preset|color|base"
+        }
+      }
+    }
+  }
+}

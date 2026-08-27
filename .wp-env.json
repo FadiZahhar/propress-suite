@@ -1,0 +1,25 @@
+{
+  "core": "WordPress/WordPress#7.1",
+  "phpVersion": "8.3",
+  "plugins": [
+    "./plugins/propress-blocks"
+  ],
+  "themes": [
+    "./themes/propress-foundation",
+    "./themes/propress-child-starter",
+    "./themes/propress-corporate",
+    "./themes/propress-editorial",
+    "./themes/propress-commerce",
+    "./themes/propress-public-sector",
+    "./themes/propress-classic-bridge",
+    "./themes/propress-classic-child-starter"
+  ],
+  "config": {
+    "WP_DEBUG": true,
+    "WP_DEBUG_LOG": true,
+    "SCRIPT_DEBUG": true
+  },
+  "mappings": {
+    "wp-content/mu-plugins/propress-local.php": "./docker/wordpress/mu-plugins/propress-local.php"
+  }
+}

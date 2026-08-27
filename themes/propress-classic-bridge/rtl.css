@@ -1,0 +1,2 @@
+/* Layout uses logical properties. Keep only direction-specific exceptions here. */
+.primary-menu, .footer-menu { padding-inline-start: 0; }

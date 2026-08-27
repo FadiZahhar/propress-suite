@@ -1,0 +1,71 @@
+{
+  "version": 3,
+  "title": "Warm",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#fffaf5"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#fff1e6"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#351c15"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#6b5148"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#e8cfc1"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#c2410c"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#9a3412"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#7c3aed"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    }
+  }
+}

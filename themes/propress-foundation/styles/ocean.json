@@ -1,0 +1,71 @@
+{
+  "version": 3,
+  "title": "Ocean",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#f3f8ff"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#0b1f33"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#475467"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#c7d7ea"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#0067b1"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#004b84"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#00a6a6"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    }
+  }
+}

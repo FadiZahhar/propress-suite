@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+/dist export-ignore
+/node_modules export-ignore
+/vendor export-ignore
+/.git export-ignore

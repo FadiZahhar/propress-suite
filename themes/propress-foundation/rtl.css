@@ -1,0 +1,2 @@
+/* Most directionality is handled with CSS logical properties. */
+[dir="rtl"] .is-style-arrow .wp-block-button__link::after { content: " ←"; }

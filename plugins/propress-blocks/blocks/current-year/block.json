@@ -1,0 +1,29 @@
+{
+  "apiVersion": 3,
+  "name": "propress/current-year",
+  "version": "0.1.0",
+  "title": "Current Year",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "Server-rendered current year with optional prefix and suffix.",
+  "textdomain": "propress-blocks",
+  "attributes": {
+    "prefix": {
+      "type": "string",
+      "default": ""
+    },
+    "suffix": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "typography": true,
+    "color": {
+      "text": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}

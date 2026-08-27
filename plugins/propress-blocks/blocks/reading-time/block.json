@@ -1,0 +1,37 @@
+{
+  "apiVersion": 3,
+  "name": "propress/reading-time",
+  "version": "0.1.0",
+  "title": "Reading Time",
+  "category": "theme",
+  "icon": "clock",
+  "description": "Estimated reading time for the current post.",
+  "textdomain": "propress-blocks",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "prefix": {
+      "type": "string",
+      "default": ""
+    },
+    "suffix": {
+      "type": "string",
+      "default": " min read"
+    },
+    "wordsPerMinute": {
+      "type": "number",
+      "default": 200
+    }
+  },
+  "supports": {
+    "html": false,
+    "typography": true,
+    "color": {
+      "text": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}

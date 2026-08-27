@@ -1,0 +1,70 @@
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME:-wordpress}
+      MARIADB_USER: ${DB_USER:-wordpress}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-wordpress}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-local-root-only}
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wordpress:
+    build:
+      context: ./docker/php
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${WORDPRESS_PORT:-8080}:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${DB_NAME:-wordpress}
+      WORDPRESS_DB_USER: ${DB_USER:-wordpress}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-wordpress}
+      WORDPRESS_DEBUG: "1"
+    volumes: &wordpress_volumes
+      - wordpress_data:/var/www/html
+      - ./themes/propress-foundation:/var/www/html/wp-content/themes/propress-foundation
+      - ./themes/propress-child-starter:/var/www/html/wp-content/themes/propress-child-starter
+      - ./themes/propress-corporate:/var/www/html/wp-content/themes/propress-corporate
+      - ./themes/propress-editorial:/var/www/html/wp-content/themes/propress-editorial
+      - ./themes/propress-commerce:/var/www/html/wp-content/themes/propress-commerce
+      - ./themes/propress-public-sector:/var/www/html/wp-content/themes/propress-public-sector
+      - ./themes/propress-classic-bridge:/var/www/html/wp-content/themes/propress-classic-bridge
+      - ./themes/propress-classic-child-starter:/var/www/html/wp-content/themes/propress-classic-child-starter
+      - ./plugins/propress-blocks:/var/www/html/wp-content/plugins/propress-blocks
+      - ./docker/wordpress/mu-plugins:/var/www/html/wp-content/mu-plugins
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    entrypoint: ["wp"]
+    depends_on:
+      db:
+        condition: service_healthy
+      wordpress:
+        condition: service_started
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${DB_NAME:-wordpress}
+      WORDPRESS_DB_USER: ${DB_USER:-wordpress}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-wordpress}
+    volumes: *wordpress_volumes
+    working_dir: /var/www/html
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports:
+      - "${MAILPIT_PORT:-8025}:8025"
+
+volumes:
+  db_data:
+  wordpress_data:

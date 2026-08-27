@@ -1,0 +1,10 @@
+<?php
+/**
+ * Title: Centered hero
+ * Slug: propress-foundation/hero-centered
+ * Categories: propress-hero
+ * Keywords: hero, centered, call to action
+ */
+?>
+<!-- wp:group {"align":"full","className":"propress-section","style":{"spacing":{"padding":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull propress-section has-base-color has-contrast-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--90);padding-bottom:var(--wp--preset--spacing--90)"><!-- wp:paragraph {"align":"center","textColor":"accent","className":"propress-eyebrow"} --><p class="has-text-align-center propress-eyebrow has-accent-color has-text-color"><?php esc_html_e( 'Clear value, accessible delivery', 'propress-foundation' ); ?></p><!-- /wp:paragraph --><!-- wp:heading {"textAlign":"center","level":1,"textColor":"base","fontSize":"display"} --><h1 class="wp-block-heading has-text-align-center has-base-color has-text-color has-display-font-size"><?php esc_html_e( 'A focused message for your next launch.', 'propress-foundation' ); ?></h1><!-- /wp:heading --><!-- wp:paragraph {"align":"center","textColor":"base","fontSize":"large"} --><p class="has-text-align-center has-base-color has-text-color has-large-font-size"><?php esc_html_e( 'Replace this demonstration copy with the audience problem, your promise, and the next useful action.', 'propress-foundation' ); ?></p><!-- /wp:paragraph --><!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} --><div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"accent","className":"is-style-arrow"} --><div class="wp-block-button is-style-arrow"><a class="wp-block-button__link has-accent-background-color has-background wp-element-button"><?php esc_html_e( 'Start here', 'propress-foundation' ); ?></a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:group -->

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<ruleset name="ProPress Suite">
+	<description>WordPress coding, security, internationalization, and PHP compatibility checks.</description>
+	<file>themes</file>
+	<file>plugins</file>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<arg name="basepath" value="."/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+	</rule>
+	<rule ref="PHPCompatibilityWP">
+		<config name="testVersion" value="7.4-"/>
+	</rule>
+	<config name="minimum_supported_wp_version" value="6.6"/>
+</ruleset>

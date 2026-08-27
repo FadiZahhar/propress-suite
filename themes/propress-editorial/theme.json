@@ -1,0 +1,103 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#fffdf8"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#f4efe5"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#211a16"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#675b52"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#d9cfc0"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#9b2c2c"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#742020"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#b7791f"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System Sans",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        },
+        {
+          "slug": "editorial-serif",
+          "name": "Editorial Serif",
+          "fontFamily": "Georgia, \"Times New Roman\", serif"
+        },
+        {
+          "slug": "mono",
+          "name": "System Mono",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, monospace"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|editorial-serif"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|primary",
+          "text": "var:preset|color|base"
+        }
+      }
+    }
+  }
+}

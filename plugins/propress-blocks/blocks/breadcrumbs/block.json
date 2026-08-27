@@ -1,0 +1,36 @@
+{
+  "apiVersion": 3,
+  "name": "propress/breadcrumbs",
+  "version": "0.1.0",
+  "title": "Breadcrumbs",
+  "category": "theme",
+  "icon": "editor-ol",
+  "description": "Accessible server-rendered breadcrumb navigation.",
+  "textdomain": "propress-blocks",
+  "attributes": {
+    "homeLabel": {
+      "type": "string",
+      "default": "Home"
+    },
+    "separator": {
+      "type": "string",
+      "default": "/"
+    },
+    "showCurrent": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "color": {
+      "text": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}

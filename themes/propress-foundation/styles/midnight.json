@@ -1,0 +1,71 @@
+{
+  "version": 3,
+  "title": "Midnight",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#101828"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#1d2939"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#f9fafb"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#d0d5dd"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#344054"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#53b1fd"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#2e90fa"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#5fe9d0"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "7.1"
+  },
+  "landingPage": "/wp-admin/site-editor.php",
+  "phpExtensionBundles": [
+    "kitchen-sink"
+  ],
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "installTheme",
+      "themeZipFile": {
+        "resource": "url",
+        "url": "https://github.com/YOUR-GITHUB-OWNER/propress-suite/releases/latest/download/propress-foundation-0.1.0.zip"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeZipFile": {
+        "resource": "url",
+        "url": "https://github.com/YOUR-GITHUB-OWNER/propress-suite/releases/latest/download/propress-corporate-0.1.0.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "url",
+        "url": "https://github.com/YOUR-GITHUB-OWNER/propress-suite/releases/latest/download/propress-blocks-0.1.0.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    }
+  ]
+}

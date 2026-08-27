@@ -1,0 +1,71 @@
+{
+  "version": 3,
+  "title": "Forest",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#fffef8"
+        },
+        {
+          "slug": "surface",
+          "name": "Surface",
+          "color": "#f2f7f1"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#132a1b"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#52605a"
+        },
+        {
+          "slug": "border",
+          "name": "Border",
+          "color": "#cbd8cc"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#176b3a"
+        },
+        {
+          "slug": "primary-dark",
+          "name": "Primary Dark",
+          "color": "#0d4d29"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#b7791f"
+        },
+        {
+          "slug": "success",
+          "name": "Success",
+          "color": "#067647"
+        },
+        {
+          "slug": "warning",
+          "name": "Warning",
+          "color": "#b54708"
+        },
+        {
+          "slug": "danger",
+          "name": "Danger",
+          "color": "#b42318"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    }
+  }
+}

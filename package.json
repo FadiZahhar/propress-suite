@@ -1,0 +1,26 @@
+{
+  "name": "propress-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Development tooling for ProPress Suite.",
+  "scripts": {
+    "lint:js": "eslint themes plugins tests scripts --ext .js",
+    "lint:css": "stylelint \"themes/**/*.css\" \"plugins/**/*.css\"",
+    "lint": "npm run lint:js && npm run lint:css",
+    "validate": "python3 scripts/validate.py",
+    "env:start": "wp-env start",
+    "env:stop": "wp-env stop",
+    "env:clean": "wp-env destroy",
+    "env:bootstrap": "bash scripts/wp-env-bootstrap.sh",
+    "test:e2e": "playwright test",
+    "package": "python3 scripts/package.py"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.55.0",
+    "@wordpress/env": "^10.0.0",
+    "eslint": "^9.0.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^39.0.0"
+  }
+}
